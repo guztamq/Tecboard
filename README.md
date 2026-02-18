@@ -3,7 +3,7 @@
 Responsive landing page developed during a Front-end course to practice HTML and CSS fundamentals.
 
 ## 🚀 Live Demo
-https://guztamq.github.io/Tecboard/
+https://gustavomrq.github.io/Tecboard/
 
 ## 🛠 Technologies
 - HTML5  
